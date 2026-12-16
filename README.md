@@ -1,4 +1,4 @@
-# SystemVerilog Verification Practice
+# SystemVerilog Verification 
 
 Self-directed learning project to prepare for hardware verification engineering roles.
 
